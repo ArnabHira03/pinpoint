@@ -1,4 +1,4 @@
-# Pinpoint
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnabHira03/ArnabHira03/river/pinpoint-banner-dark.svg"><img src="https://raw.githubusercontent.com/ArnabHira03/ArnabHira03/river/pinpoint-banner-light.svg" width="100%" alt="Pinpoint"></picture></p>
 
 Drop numbered comment pins on any live web page, and review it together.
 
